@@ -141,6 +141,7 @@ svg { flex-shrink: 0; }
 
 @media (min-width: 768px) {
   .hero-grid { grid-template-columns: 1fr 1fr; }
+  .hero-text { transform: translateY(-24px); }
 }
 
 .hero-text { color: var(--white); display: flex; flex-direction: column; gap: 24px; position: relative; padding-left: 20px; }
